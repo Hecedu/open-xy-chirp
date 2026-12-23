@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "Realistic bird calls tuned to the keys, from a rattling wren to a hooting owl.",
+  "presetDefaults": {
+    "amp": {
+      "release": 16384
+    }
+  }
+}

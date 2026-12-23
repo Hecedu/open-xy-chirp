@@ -1,0 +1,174 @@
+{
+  "schema": 2,
+  "id": "chirp",
+  "name": "Chirp",
+  "parameters": [
+    {
+      "id": "bird",
+      "label": "Bird",
+      "default": 0.4375,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "wren",
+            "label": "Wren"
+          },
+          {
+            "id": "finch",
+            "label": "Finch"
+          },
+          {
+            "id": "lark",
+            "label": "Lark"
+          },
+          {
+            "id": "robin",
+            "label": "Robin"
+          },
+          {
+            "id": "piha",
+            "label": "Piha"
+          },
+          {
+            "id": "veery",
+            "label": "Veery"
+          },
+          {
+            "id": "cuco",
+            "label": "Cuco"
+          },
+          {
+            "id": "owl",
+            "label": "Owl"
+          }
+        ]
+      },
+      "slot": 0,
+      "unit": "none",
+      "caption": "enumLabel"
+    },
+    {
+      "id": "song",
+      "label": "Song",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "slot": 1,
+      "unit": "none",
+      "caption": "stock00to99"
+    },
+    {
+      "id": "swoop",
+      "label": "Swoop",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "slot": 2,
+      "unit": "none",
+      "caption": "stock00to99"
+    },
+    {
+      "id": "rasp",
+      "label": "Rasp",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "slot": 3,
+      "unit": "none",
+      "caption": "stock00to99"
+    }
+  ],
+  "presets": {
+    "Robin": {
+      "bird": 0.4375,
+      "song": 0.4,
+      "swoop": 0.5,
+      "rasp": 0
+    },
+    "Dawn": {
+      "bird": 0.3125,
+      "song": 0.62,
+      "swoop": 0.5,
+      "rasp": 0.04
+    },
+    "Wren": {
+      "bird": 0.0625,
+      "song": 0.66,
+      "swoop": 0.5,
+      "rasp": 0.05
+    },
+    "Whistler": {
+      "bird": 0.5625,
+      "song": 0.2,
+      "swoop": 0.5,
+      "rasp": 0
+    },
+    "Spiral": {
+      "bird": 0.6875,
+      "song": 0.45,
+      "swoop": 0.55,
+      "rasp": 0.1
+    },
+    "Cuckoo": {
+      "bird": 0.8125,
+      "song": 0.12,
+      "swoop": 0.5,
+      "rasp": 0
+    },
+    "Night Owl": {
+      "bird": 0.9375,
+      "song": 0.3,
+      "swoop": 0.5,
+      "rasp": 0.12
+    },
+    "Trill": {
+      "bird": 0.1875,
+      "song": 1,
+      "swoop": 0.35,
+      "rasp": 0
+    },
+    "Buzzer": {
+      "bird": 0.1875,
+      "song": 0.5,
+      "swoop": 0.4,
+      "rasp": 0.8
+    },
+    "Tuned": {
+      "bird": 0.4375,
+      "song": 0,
+      "swoop": 0,
+      "rasp": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 128,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 4,
+    "outputPeakQ31": 1073741824,
+    "releaseCallback": 1,
+    "display": {
+      "stateBytes": 40,
+      "stateAlignment": 4,
+      "paths": 3,
+      "points": 64,
+      "nodes": 30,
+      "texts": 0,
+      "palette": 0,
+      "audioTransport": 1,
+      "audioWords": 1,
+      "audioMode": 1,
+      "affine": 1
+    }
+  }
+}
