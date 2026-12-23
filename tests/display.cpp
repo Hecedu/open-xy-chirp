@@ -120,9 +120,24 @@ int changed(const chirp::Frame& a, const chirp::Frame& b) {
     }
     return count;
 }
+
+// Song 0 leaves the branch bare; the first leaf is whole by 0.05, as the rest follow.
+void bare() {
+    for (double song : {0.0, 0.05}) {
+        Screen s;
+        s.set(3, song, 0.5, 0);
+        s.settle();
+        int open = 0;
+        for (int leaf = 11; leaf < 21; ++leaf) open += s.frame.nodes[leaf].paint != opxy::draw::Paint::hidden;
+        check(open == (song > 0), "the wrong leaves are out", song, open);
+        const double size = std::hypot(q10(s.frame.nodes[11].a), q10(s.frame.nodes[11].b));
+        if (song > 0) check(size > 0.98, "the first leaf stays small", song, size);
+    }
+}
 }
 
 int main() {
+    bare();
     for (int bird = 0; bird < 8; ++bird)
         for (int swoop = 0; swoop <= 8; ++swoop)
             for (int rasp = 0; rasp <= 8; ++rasp)

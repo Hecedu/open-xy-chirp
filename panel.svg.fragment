@@ -2,13 +2,13 @@
   <path id="chirp_node_11" transform="matrix(1 0 0 1 318 181)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_13" transform="matrix(1 0 0 1 282 170)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_15" transform="matrix(1 0 0 1 213 162)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#777777" stroke="#777777" stroke-width="0.5"/>
-  <path id="chirp_node_17" transform="matrix(1 0 0 1 0 0)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_19" transform="matrix(1 0 0 1 0 0)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_28" transform="matrix(1 0 0 1 0 0)" d="M344 178 L326 184 L306 193 L288 199 L276 201 L276 199 L287 196.5 L304 189 L322 179 L336 174 Z" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5"/>
   <path id="chirp_node_29" transform="matrix(1 0 0 1 0 0)" d="M484 170 L450 172 L410 172 L370 173 L330 172 L296 170 L262 168 L236 165 L208 160.5 L208 162.5 L234 169 L262 174 L296 178 L330 182 L370 184 L410 185 L450 186 L484 188 Z" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5"/>
   <path id="chirp_node_12" transform="matrix(1 0 0 1 240 167)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#777777" stroke="#777777" stroke-width="0.5"/>
   <path id="chirp_node_14" transform="matrix(1 0 0 1 262 178)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_16" transform="matrix(1 0 0 1 0 0)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
+  <path id="chirp_node_17" transform="matrix(1 0 0 1 0 0)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_18" transform="matrix(1 0 0 1 0 0)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#777777" stroke="#777777" stroke-width="0.5"/>
   <path id="chirp_node_20" transform="matrix(1 0 0 1 0 0)" d="M0 0 L4 -1.2 L9 -5 L15 -6.6 L21 -5 L28 -0.8 L28 0.2 L21 4 L15 5.2 L9 4 L4 1.2 Z" fill="#A5A5A5" stroke="#A5A5A5" stroke-width="0.5"/>
   <path id="chirp_node_21" transform="matrix(1 0 0 1 406.4 148.787)" d="M0 -3 L20 -4.4 L42 -5.6 L53 -5.4 L58 -3.4 L60 0 L58 3 L52 5 L40 5.4 L20 4.4 L0 3 Z" fill="#E2E2E2" stroke="#E2E2E2" stroke-width="0.5"/>

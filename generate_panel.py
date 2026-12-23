@@ -98,9 +98,10 @@ def elements(frame, prefix='chirp_', at=None):
             transform = 'matrix(1 0 0 1 %g %g)' % tuple(pose[4:])
             return '<%s id="%snode_%d" transform="%s" %s/>' % (kind, prefix, i, transform, attributes(values))
         return '<%s transform="matrix(%s)" %s/>' % (kind, ' '.join('%g' % v for v in pose), attributes(values))
-    drawn += [node(i) for i in range(11, 21) if i % 2]  # leaves behind the branch
+    behind = [11, 13, 15, 19]  # leaves behind the branch; 17 grows from the twig's tip, over it
+    drawn += [node(i) for i in behind]
     drawn += [node(28), node(29)]
-    drawn += [node(i) for i in range(11, 21) if not i % 2]
+    drawn += [node(i) for i in range(11, 21) if i not in behind]
     drawn += [node(i) for i in (21, 22, 23, 9, 10, 0, 1, 2, 4, 3, 24, 25, 26, 27, 5, 6, 7, 8)]
     return drawn
 

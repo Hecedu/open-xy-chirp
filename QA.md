@@ -57,6 +57,7 @@ removes or alters something a person would check on the device updates its lines
 - [ ] The owl's beak faces you: its lower half drops with each hoot
 - [ ] The beak opens with each chirp, and is shut between chirps and when nothing plays
 - [ ] A held key keeps singing with small differences; a short tap still gives a whole chirp
+- [ ] At Song 0 the branch is bare; the leaf at the tip of the small twig grows in front of it
 - [ ] Song grows leaves, Swoop leans the bird, lifting and fanning its tail; Rasp ruffles its feathers
 - [ ] Eight held notes with Rasp full and the page open: no dropouts, and the screen stays smooth
 

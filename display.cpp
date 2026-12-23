@@ -293,10 +293,12 @@ inline void display(DisplayState& state, const opxy::SynthScreenInput& input, Fr
 
     const i32 below = kRise * left(state.age, kRising);
     for (u32 i = 0; i < 2; ++i) pose(frame, kBranch + i, {0, below}, unit, {unit, 0});
-    // Leaves come out one after another.
+    // Leaves come out one after another, each half a step ahead of its turn but the
+    // first, which starts from nothing: Song 0 leaves the branch bare.
     for (u32 i = 0; i < kLeafCount; ++i) {
         const i32 shut = left(state.age - kLeavesAfter - static_cast<i32>(i) * kNextLeaf, kOpening);
-        const i32 grown = clamp(state.song * 10 + unit / 2 - static_cast<i32>(i) * unit, 0, unit) * (unit - shut) / unit;
+        const i32 turn = i ? state.song * 10 + unit / 2 - static_cast<i32>(i) * unit : state.song * 20;
+        const i32 grown = clamp(turn, 0, unit) * (unit - shut) / unit;
         if (grown < 80) {
             conceal(frame, kLeaves + i);
             continue;
