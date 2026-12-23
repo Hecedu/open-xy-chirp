@@ -5,6 +5,8 @@ plays; there are no recordings. A key plays a call tuned to its note, raised by
 octaves to where that bird sings. Holding the key keeps it singing, never quite
 the same way twice; letting go lets it finish its chirp.
 
+![Chirp's screen: a robin singing on a leafy branch, with Bird, Song, Swoop and Rasp along the top](docs/media/chirp.png)
+
 | Encoder | Sound | Screen |
 | --- | --- | --- |
 | **Bird** | Eight birds: Wren, Finch, Lark, Robin, Piha, Veery, Cuco (cuckoo), Owl | The bird jumps off the branch, and the next jumps in |
@@ -13,6 +15,10 @@ the same way twice; letting go lets it finish its chirp.
 | **Rasp** | A pure whistle, then harmonics and a second voice, then buzz and breath | Its feathers ruffle and its tail spreads |
 
 The beak opens with each chirp that sounds. Ten presets start from these.
+
+![The eight birds: Wren, Finch, Lark, Robin, Piha, Veery, Cuco and Owl](docs/media/chirp-birds.png)
+
+Screens are from the web preview; the OP-XY uses its own font.
 
 Opening the page, or another track, starts a short entrance: the branch rises
 from below with the bird close behind, there in 200 ms, and the leaves open one
