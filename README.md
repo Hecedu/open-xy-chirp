@@ -72,7 +72,7 @@ encoders differ; `tests/display.cpp` checks the outlines, the bird's place and
 its beak. Keep generated output outside this
 repository. The generated workflow checks source, sound tests and synth previews
 on Linux, and compiles the native module on Windows; it never uses a device.
-Its `OPEN_XY_REF` starts at `staging`; pin a compatible SDK commit for a release.
+Its `OPEN_XY_REF` pins the SDK commit this release was built with.
 
 ## Hardware and publication
 
